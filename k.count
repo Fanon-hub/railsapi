@@ -1,0 +1,26 @@
+=> 
+[[32m#<Task:0x000072af85649400[0m
+  id: [34m[1m2[0m,
+  title: [31m[1m"[0m[31mtitle_01[0m[31m[1m"[0m,
+  description: [31m[1m"[0m[31mdescription_01[0m[31m[1m"[0m,
+  created_at: [31m[1m"[0m[31m2025-12-20 19:11:09.093696000 +0000[0m[31m[1m"[0m,
+  updated_at: [31m[1m"[0m[31m2025-12-20 19:11:09.093696000 +0000[0m[31m[1m"[0m[32m>[0m,
+ [32m#<Task:0x000072af85329248[0m
+  id: [34m[1m3[0m,
+  title: [31m[1m"[0m[31mtitle_01[0m[31m[1m"[0m,
+  description: [31m[1m"[0m[31mdescription_01[0m[31m[1m"[0m,
+  created_at: [31m[1m"[0m[31m2025-12-20 19:11:09.191471000 +0000[0m[31m[1m"[0m,
+  updated_at: [31m[1m"[0m[31m2025-12-20 19:11:09.191471000 +0000[0m[31m[1m"[0m[32m>[0m,
+ [32m#<Task:0x000072af85329108[0m
+  id: [34m[1m4[0m,
+  title: [31m[1m"[0m[31mreading book[0m[31m[1m"[0m,
+  description: [31m[1m"[0m[31mfor study programming[0m[31m[1m"[0m,
+  created_at: [31m[1m"[0m[31m2025-12-22 06:32:32.803194000 +0000[0m[31m[1m"[0m,
+  updated_at: [31m[1m"[0m[31m2025-12-22 06:32:32.803194000 +0000[0m[31m[1m"[0m[32m>[0m,
+ [32m#<Task:0x000072af85328fc8[0m
+  id: [34m[1m5[0m,
+  title: [31m[1m"[0m[31mChristmas Greetings[0m[31m[1m"[0m,
+  description:
+   [31m[1m"[0m[31mHello, Receive my warm christmas greetings and hap...[0m[31m[1m"[0m,
+  created_at: [31m[1m"[0m[31m2025-12-22 07:45:46.825302000 +0000[0m[31m[1m"[0m,
+  updated_at: [31m[1m"[0m[31m2025-12-22 07:45:46.825302000 +0000[0m[31m[1m"[0m[32m>[0m]
